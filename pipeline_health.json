@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-06-01T07:29:52.056248+00:00",
+  "generated_at": "2026-06-08T14:55:42.679259+00:00",
   "overall": "RED",
   "counts": {
     "green": 21,
-    "yellow": 0,
-    "red": 3,
+    "yellow": 1,
+    "red": 2,
     "total": 24
   },
   "checks": [
@@ -12,7 +12,7 @@
       "file": "live_prices.json",
       "kind": "json",
       "exists": true,
-      "size_bytes": 697443,
+      "size_bytes": 263753,
       "age_hours": 0.0,
       "status": "GREEN"
     },
@@ -20,7 +20,7 @@
       "file": "data_quality_alerts.json",
       "kind": "json",
       "exists": true,
-      "size_bytes": 10903,
+      "size_bytes": 3169,
       "age_hours": 0.0,
       "generated_age_hours": 0.0,
       "status": "GREEN"
@@ -29,7 +29,7 @@
       "file": "price_diff.json",
       "kind": "json",
       "exists": true,
-      "size_bytes": 2784,
+      "size_bytes": 9920,
       "age_hours": 0.0,
       "generated_age_hours": 0.0,
       "status": "GREEN"
@@ -38,7 +38,7 @@
       "file": "morning_brief_v2.json",
       "kind": "json",
       "exists": true,
-      "size_bytes": 9409,
+      "size_bytes": 9941,
       "age_hours": 0.0,
       "generated_age_hours": 0.0,
       "status": "GREEN"
@@ -47,7 +47,7 @@
       "file": "price_alerts.json",
       "kind": "json",
       "exists": true,
-      "size_bytes": 19329,
+      "size_bytes": 15930,
       "age_hours": 0.0,
       "generated_age_hours": 0.0,
       "status": "GREEN"
@@ -56,7 +56,7 @@
       "file": "source_reliability.json",
       "kind": "json",
       "exists": true,
-      "size_bytes": 3387,
+      "size_bytes": 2590,
       "age_hours": 0.0,
       "generated_age_hours": 0.0,
       "status": "GREEN"
@@ -65,7 +65,7 @@
       "file": "daily_recap_v2.json",
       "kind": "json",
       "exists": true,
-      "size_bytes": 5931,
+      "size_bytes": 5850,
       "age_hours": 0.0,
       "generated_age_hours": 0.0,
       "status": "GREEN"
@@ -74,7 +74,7 @@
       "file": "daily_recap_v2.html",
       "kind": "html",
       "exists": true,
-      "size_bytes": 13357,
+      "size_bytes": 13397,
       "age_hours": 0.0,
       "status": "GREEN"
     },
@@ -82,7 +82,7 @@
       "file": "signal_calibration.json",
       "kind": "json",
       "exists": true,
-      "size_bytes": 2746,
+      "size_bytes": 2920,
       "age_hours": 0.0,
       "generated_age_hours": 0.0,
       "status": "GREEN"
@@ -91,7 +91,7 @@
       "file": "fw_weights.json",
       "kind": "json",
       "exists": true,
-      "size_bytes": 161,
+      "size_bytes": 155,
       "age_hours": 0.0,
       "status": "GREEN"
     },
@@ -99,7 +99,7 @@
       "file": "learning_summary.json",
       "kind": "json",
       "exists": true,
-      "size_bytes": 2523,
+      "size_bytes": 2557,
       "age_hours": 0.0,
       "generated_age_hours": 0.0,
       "status": "GREEN"
@@ -108,7 +108,7 @@
       "file": "arbitrage_v2.json",
       "kind": "json",
       "exists": true,
-      "size_bytes": 125856,
+      "size_bytes": 115113,
       "age_hours": 0.0,
       "generated_age_hours": 0.0,
       "status": "GREEN"
@@ -117,7 +117,7 @@
       "file": "trading_journal.json",
       "kind": "json",
       "exists": true,
-      "size_bytes": 3772,
+      "size_bytes": 3610,
       "age_hours": 0.0,
       "generated_age_hours": 0.0,
       "status": "GREEN"
@@ -126,7 +126,7 @@
       "file": "past_picks.json",
       "kind": "json",
       "exists": true,
-      "size_bytes": 10924,
+      "size_bytes": 10513,
       "age_hours": 0.0,
       "generated_age_hours": 0.0,
       "status": "GREEN"
@@ -135,7 +135,7 @@
       "file": "pop_changes.json",
       "kind": "json",
       "exists": true,
-      "size_bytes": 220,
+      "size_bytes": 212,
       "age_hours": 0.0,
       "generated_age_hours": 0.0,
       "status": "GREEN"
@@ -144,45 +144,45 @@
       "file": "homepage_feed.json",
       "kind": "json",
       "exists": true,
-      "size_bytes": 227102,
-      "age_hours": 16.4,
-      "generated_age_hours": 16.4,
+      "size_bytes": 224044,
+      "age_hours": 0.1,
+      "generated_age_hours": 26.3,
       "status": "RED",
-      "reason": "stale: 16.4h > 12h"
+      "reason": "stale: 26.3h > 12h"
     },
     {
       "file": "cards_full.json",
       "kind": "json",
       "exists": true,
-      "size_bytes": 1381172,
-      "age_hours": 16.4,
-      "generated_age_hours": 16.4,
+      "size_bytes": 1425234,
+      "age_hours": 0.1,
+      "generated_age_hours": 26.3,
       "status": "RED",
-      "reason": "stale: 16.4h > 12h"
+      "reason": "stale: 26.3h > 12h"
     },
     {
       "file": "cards.html",
       "kind": "html",
       "exists": true,
-      "size_bytes": 1815703,
-      "age_hours": 16.4,
-      "status": "RED",
-      "reason": "stale: 16.4h > 12h"
+      "size_bytes": 1797694,
+      "age_hours": 0.1,
+      "status": "GREEN"
     },
     {
       "file": "future_winners.json",
       "kind": "json",
       "exists": true,
-      "size_bytes": 20651,
-      "age_hours": 16.4,
-      "generated_age_hours": 16.4,
-      "status": "GREEN"
+      "size_bytes": 21439,
+      "age_hours": 0.1,
+      "generated_age_hours": 26.3,
+      "status": "YELLOW",
+      "reason": "aging: 26.3h > 24h"
     },
     {
       "file": "set_heat.json",
       "kind": "json",
       "exists": true,
-      "size_bytes": 28615,
+      "size_bytes": 27616,
       "age_hours": 0.0,
       "generated_age_hours": 0.0,
       "status": "GREEN"
@@ -191,7 +191,7 @@
       "file": "sealed_market.json",
       "kind": "json",
       "exists": true,
-      "size_bytes": 25344,
+      "size_bytes": 24322,
       "age_hours": 0.0,
       "generated_age_hours": 0.0,
       "status": "GREEN"
@@ -200,7 +200,7 @@
       "file": "email_digest.html",
       "kind": "html",
       "exists": true,
-      "size_bytes": 8760,
+      "size_bytes": 10245,
       "age_hours": 0.0,
       "status": "GREEN"
     },
@@ -208,7 +208,7 @@
       "file": "weekly_recap.html",
       "kind": "html",
       "exists": true,
-      "size_bytes": 9362,
+      "size_bytes": 9292,
       "age_hours": 0.0,
       "status": "GREEN"
     },
@@ -216,7 +216,7 @@
       "file": "auto_tweet.json",
       "kind": "json",
       "exists": true,
-      "size_bytes": 1733,
+      "size_bytes": 1749,
       "age_hours": 0.0,
       "generated_age_hours": 0.0,
       "status": "GREEN"
